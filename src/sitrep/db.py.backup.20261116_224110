@@ -1,0 +1,257 @@
+"""SQLite database: schema, thread-wrapped single writer, migrations."""
+from __future__ import annotations
+
+import asyncio
+import hashlib
+import json
+import sqlite3
+from functools import partial
+from pathlib import Path
+from typing import Any, Sequence
+
+from sitrep.clock import Clock, WallClock
+
+SCHEMA_VERSION = 1
+
+SCHEMA_SQL = """\
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=NORMAL;
+PRAGMA busy_timeout=5000;
+PRAGMA foreign_keys=ON;
+PRAGMA temp_store=MEMORY;
+PRAGMA mmap_size=268435456;
+
+CREATE TABLE IF NOT EXISTS sources(
+  id TEXT PRIMARY KEY, name TEXT NOT NULL, owner_group TEXT NOT NULL,
+  country TEXT, region TEXT, tier INTEGER NOT NULL CHECK(tier BETWEEN 1 AND 4),
+  state_affiliated INTEGER NOT NULL DEFAULT 0, state_country TEXT,
+  wire_syndicated INTEGER NOT NULL DEFAULT 0,
+  class TEXT NOT NULL DEFAULT 'news',
+  lang TEXT DEFAULT 'en', homepage TEXT);
+
+CREATE TABLE IF NOT EXISTS feeds(
+  id INTEGER PRIMARY KEY, source_id TEXT NOT NULL REFERENCES sources(id),
+  url TEXT NOT NULL UNIQUE, kind TEXT NOT NULL DEFAULT 'rss',
+  category_hint TEXT, min_s INTEGER, max_s INTEGER, interval_s INTEGER,
+  etag TEXT, last_modified TEXT, body_hash TEXT,
+  next_due_at INTEGER, last_poll_at INTEGER, last_ok_at INTEGER, last_new_item_at INTEGER,
+  median_gap_s INTEGER, consec_fail INTEGER DEFAULT 0, last_status INTEGER, last_error TEXT,
+  state TEXT NOT NULL DEFAULT 'active', enabled INTEGER NOT NULL DEFAULT 1);
+CREATE INDEX IF NOT EXISTS feeds_due ON feeds(next_due_at) WHERE enabled=1 AND state!='disabled';
+
+CREATE TABLE IF NOT EXISTS feed_health_daily(
+  feed_id INTEGER, day TEXT, polls INTEGER DEFAULT 0, ok INTEGER DEFAULT 0,
+  not_modified INTEGER DEFAULT 0, errors INTEGER DEFAULT 0,
+  items_new INTEGER DEFAULT 0, avg_latency_ms INTEGER DEFAULT 0,
+  p95_latency_ms INTEGER DEFAULT 0,
+  PRIMARY KEY(feed_id, day)) WITHOUT ROWID;
+
+CREATE TABLE IF NOT EXISTS articles(
+  id INTEGER PRIMARY KEY, feed_id INTEGER NOT NULL, source_id TEXT NOT NULL,
+  url TEXT NOT NULL, canon_url TEXT NOT NULL, url_key BLOB NOT NULL UNIQUE,
+  title TEXT NOT NULL, title_key BLOB NOT NULL, summary TEXT,
+  published_at INTEGER NOT NULL, first_seen_at INTEGER NOT NULL,
+  wire_origin TEXT, origin_key TEXT NOT NULL, backfill INTEGER DEFAULT 0,
+  revision_count INTEGER DEFAULT 0, cluster_id INTEGER REFERENCES clusters(id),
+  alert_json TEXT);
+CREATE INDEX IF NOT EXISTS art_cluster ON articles(cluster_id);
+CREATE INDEX IF NOT EXISTS art_pub ON articles(published_at);
+CREATE INDEX IF NOT EXISTS art_titlekey ON articles(source_id, title_key, published_at);
+
+CREATE TABLE IF NOT EXISTS clusters(
+  id INTEGER PRIMARY KEY, rep_title TEXT NOT NULL, llm_title TEXT,
+  first_seen_at INTEGER NOT NULL, last_update_at INTEGER NOT NULL,
+  member_count INTEGER DEFAULT 0, independent_count INTEGER DEFAULT 0,
+  state_count INTEGER DEFAULT 0, x_count INTEGER DEFAULT 0,
+  tier_min INTEGER, region_count INTEGER DEFAULT 0, corroboration REAL DEFAULT 0,
+  confirm_label TEXT NOT NULL DEFAULT 'SINGLE_SOURCE',
+  heur_severity INTEGER DEFAULT 1, severity INTEGER DEFAULT 1,
+  severity_src TEXT DEFAULT 'heuristic', severity_reason TEXT,
+  category TEXT, region TEXT, country TEXT, summary TEXT,
+  entities_json TEXT, claims_status TEXT, claims_note TEXT,
+  unverified_high INTEGER DEFAULT 0,
+  llm_status TEXT DEFAULT 'none', llm_input_hash TEXT, llm_at INTEGER,
+  rank REAL DEFAULT 0, is_alert INTEGER DEFAULT 0,
+  hidden INTEGER DEFAULT 0, merged_into INTEGER);
+CREATE INDEX IF NOT EXISTS cl_rank ON clusters(hidden, rank DESC);
+CREATE INDEX IF NOT EXISTS cl_upd ON clusters(last_update_at);
+CREATE INDEX IF NOT EXISTS cl_sev ON clusters(severity DESC, last_update_at DESC);
+
+CREATE TABLE IF NOT EXISTS cluster_origins(
+  cluster_id INTEGER, origin_key TEXT, tier INTEGER, region TEXT,
+  state INTEGER, class TEXT DEFAULT 'news', n INTEGER,
+  PRIMARY KEY(cluster_id, origin_key)) WITHOUT ROWID;
+
+CREATE VIRTUAL TABLE IF NOT EXISTS articles_fts USING fts5(
+  title, summary, content='articles', content_rowid='id',
+  tokenize='unicode61 remove_diacritics 2');
+
+CREATE TRIGGER IF NOT EXISTS articles_ai AFTER INSERT ON articles BEGIN
+  INSERT INTO articles_fts(rowid, title, summary)
+    VALUES (new.id, new.title, new.summary);
+END;
+CREATE TRIGGER IF NOT EXISTS articles_ad AFTER DELETE ON articles BEGIN
+  INSERT INTO articles_fts(articles_fts, rowid, title, summary)
+    VALUES ('delete', old.id, old.title, old.summary);
+END;
+CREATE TRIGGER IF NOT EXISTS articles_au AFTER UPDATE OF title, summary ON articles BEGIN
+  INSERT INTO articles_fts(articles_fts, rowid, title, summary)
+    VALUES ('delete', old.id, old.title, old.summary);
+  INSERT INTO articles_fts(rowid, title, summary)
+    VALUES (new.id, new.title, new.summary);
+END;
+
+CREATE TABLE IF NOT EXISTS llm_queue(
+  cluster_id INTEGER PRIMARY KEY, reason TEXT, priority INTEGER,
+  enqueued_at INTEGER, attempts INTEGER DEFAULT 0);
+
+CREATE TABLE IF NOT EXISTS llm_calls(
+  id INTEGER PRIMARY KEY, at INTEGER, model TEXT, purpose TEXT,
+  tokens_in INTEGER, tokens_out INTEGER, latency_ms INTEGER,
+  status TEXT, error TEXT);
+
+CREATE TABLE IF NOT EXISTS briefs(
+  id INTEGER PRIMARY KEY, created_at INTEGER, model TEXT,
+  headline TEXT, body_json TEXT, input_hash TEXT);
+
+CREATE TABLE IF NOT EXISTS events_log(
+  id INTEGER PRIMARY KEY, at INTEGER, type TEXT,
+  cluster_id INTEGER, payload TEXT);
+
+CREATE TABLE IF NOT EXISTS kv(k TEXT PRIMARY KEY, v TEXT);
+"""
+
+
+class Database:
+    """Thread-wrapped SQLite single-writer with read-only pool for queries."""
+
+    def __init__(self, db_path: Path, clock: Clock | None = None) -> None:
+        self.db_path = db_path
+        self.clock = clock or WallClock()
+        self._writer: sqlite3.Connection | None = None
+        self._initialized = False
+        self._write_lock = asyncio.Lock()
+
+    def _get_writer(self) -> sqlite3.Connection:
+        if self._writer is None:
+            self.db_path.parent.mkdir(parents=True, exist_ok=True)
+            conn = sqlite3.connect(
+                str(self.db_path), check_same_thread=False,
+                isolation_level=None,  # autocommit; we manage transactions via BEGIN/COMMIT
+            )
+            conn.row_factory = sqlite3.Row
+            self._writer = conn
+        return self._writer
+
+    def _init_schema(self) -> None:
+        if self._initialized:
+            return
+        conn = self._get_writer()
+        conn.executescript(SCHEMA_SQL)
+        conn.execute(
+            "INSERT OR REPLACE INTO kv(k, v) VALUES ('schema_version', ?)",
+            (str(SCHEMA_VERSION),),
+        )
+        conn.commit()
+        self._initialized = True
+
+    def get_reader(self) -> sqlite3.Connection:
+        """Return a read-only connection (for API handlers in threads)."""
+        conn = sqlite3.connect(
+            f"file:{self.db_path}?mode=ro", uri=True, check_same_thread=False
+        )
+        conn.row_factory = sqlite3.Row
+        conn.execute("PRAGMA query_only=ON")
+        return conn
+
+    # --- sync writer ops (run via to_thread) ---
+
+    def _execute(self, sql: str, params: Sequence[Any] = ()) -> sqlite3.Cursor:
+        self._init_schema()
+        return self._get_writer().execute(sql, params)
+
+    def _executemany(self, sql: str, params_seq: Sequence[Sequence[Any]]) -> None:
+        self._init_schema()
+        self._get_writer().executemany(sql, params_seq)
+
+    def _commit(self) -> None:
+        if self._writer and self._writer.in_transaction:
+            self._writer.commit()
+
+    def _fetchall(self, sql: str, params: Sequence[Any] = ()) -> list[sqlite3.Row]:
+        self._init_schema()
+        return self._get_writer().execute(sql, params).fetchall()
+
+    def _fetchone(self, sql: str, params: Sequence[Any] = ()) -> sqlite3.Row | None:
+        self._init_schema()
+        return self._get_writer().execute(sql, params).fetchone()
+
+    # --- async wrappers ---
+
+    async def execute(self, sql: str, params: Sequence[Any] = ()) -> None:
+        async with self._write_lock:
+            await asyncio.to_thread(self._execute, sql, params)
+
+    async def execute_returning(self, sql: str, params: Sequence[Any] = ()) -> int:
+        """Execute INSERT and return lastrowid."""
+        def _run() -> int:
+            cur = self._execute(sql, params)
+            return cur.lastrowid or 0
+        async with self._write_lock:
+            return await asyncio.to_thread(_run)
+
+    async def executemany(self, sql: str, params_seq: Sequence[Sequence[Any]]) -> None:
+        async with self._write_lock:
+            await asyncio.to_thread(self._executemany, sql, params_seq)
+
+    async def commit(self) -> None:
+        async with self._write_lock:
+            await asyncio.to_thread(self._commit)
+
+    async def fetchall(self, sql: str, params: Sequence[Any] = ()) -> list[sqlite3.Row]:
+        return await asyncio.to_thread(self._fetchall, sql, params)
+
+    async def fetchone(self, sql: str, params: Sequence[Any] = ()) -> sqlite3.Row | None:
+        return await asyncio.to_thread(self._fetchone, sql, params)
+
+    async def init(self) -> None:
+        await asyncio.to_thread(self._init_schema)
+
+    def init_sync(self) -> None:
+        self._init_schema()
+
+    def close(self) -> None:
+        if self._writer:
+            self._writer.close()
+            self._writer = None
+        self._initialized = False
+
+    # --- convenience ---
+
+    async def kv_get(self, key: str) -> str | None:
+        row = await self.fetchone("SELECT v FROM kv WHERE k=?", (key,))
+        return row["v"] if row else None
+
+    async def kv_set(self, key: str, value: str) -> None:
+        await self.execute("INSERT OR REPLACE INTO kv(k,v) VALUES(?,?)", (key, value))
+        await self.commit()
+
+    async def emit_event(self, event_type: str, cluster_id: int | None, payload: dict) -> int:
+        eid = await self.execute_returning(
+            "INSERT INTO events_log(at,type,cluster_id,payload) VALUES(?,?,?,?)",
+            (int(self.clock.now()), event_type, cluster_id, json.dumps(payload)),
+        )
+        await self.commit()
+        return eid
+
+    async def log_llm_call(
+        self, model: str, purpose: str, tokens_in: int, tokens_out: int,
+        latency_ms: int, status: str, error: str | None = None,
+    ) -> None:
+        await self.execute(
+            "INSERT INTO llm_calls(at,model,purpose,tokens_in,tokens_out,latency_ms,status,error)"
+            " VALUES(?,?,?,?,?,?,?,?)",
+            (int(self.clock.now()), model, purpose, tokens_in, tokens_out,
+             latency_ms, status, error),
+        )
+        await self.commit()

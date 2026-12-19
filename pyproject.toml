@@ -1,0 +1,33 @@
+[project]
+name = "sitrep"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Jason Paul Michaels", email = "jason@jasonpaulmichaels.co" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.163.1",
+    "feedparser>=6.0.14",
+    "httpx>=0.28.1",
+    "python-dateutil>=4.0.0",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+sitrep = "sitrep.app:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-cov>=7.1.0",
+    "respx>=0.23.1",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

@@ -1,0 +1,468 @@
+[
+ {
+  "name": "USGS Earthquakes - Significant (past day)",
+  "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson",
+  "format": "geojson",
+  "category": "hazard",
+  "region": "global",
+  "parse_notes": "features[].properties: title, mag, place, time (epoch ms), url, alert (green/yellow/orange/red PAGER), tsunami (0/1), sig; geometry.coordinates=[lon,lat,depthkm]. May be empty array on quiet days (verified 1 feature at test). Dedupe on features[].id.",
+  "poll_seconds": 120,
+  "tier": 1
+ },
+ {
+  "name": "USGS Earthquakes M4.5+ (past day)",
+  "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
+  "format": "geojson",
+  "category": "hazard",
+  "region": "global",
+  "parse_notes": "Same schema as significant feed (12 features at test). Use metadata.generated for cache check. Other variants: 2.5_hour, 4.5_week, all_hour.",
+  "poll_seconds": 300,
+  "tier": 2
+ },
+ {
+  "name": "NWS Active Alerts - Severe/Extreme",
+  "url": "https://api.weather.gov/alerts/active?status=actual&severity=Extreme,Severe",
+  "format": "geojson",
+  "category": "hazard",
+  "region": "north_america",
+  "parse_notes": "Requires identifying User-Agent (set). features[].properties: event, headline, severity (Extreme/Severe/Moderate/Minor), urgency, certainty, areaDesc, sent, effective, expires, @id. Filters: severity, event, area=STATE, urgency, certainty. 95 features at test (~400KB), so poll sparingly or filter by event/area. Use severity=Extreme alone for headline-only (2 at test).",
+  "poll_seconds": 300,
+  "tier": 2,
+  "headers": {
+   "User-Agent": "SITREP/1.0 (personal news reader)"
+  }
+ },
+ {
+  "name": "NOAA SWPC Space Weather Alerts",
+  "url": "https://services.swpc.noaa.gov/products/alerts.json",
+  "format": "json",
+  "category": "hazard",
+  "region": "global",
+  "parse_notes": "JSON array (70 at test): product_id, issue_datetime (UTC 'YYYY-MM-DD HH:MM:SS.mmm'), message (multi-line text; first lines include 'Space Weather Message Code' e.g. ALTEF3, WARK07; parse code for severity: K-index, X-ray flare, radio blackout).",
+  "poll_seconds": 300,
+  "tier": 2
+ },
+ {
+  "name": "NOAA SWPC Scales (R/S/G now)",
+  "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
+  "format": "json",
+  "category": "hazard",
+  "region": "global",
+  "parse_notes": "Object keyed '-1','0','1','2','3' (past/current/forecast days). Each has R/S/G {Scale:'0'..'5', Text}. Key '0' = current. Alert when any Scale >= 3.",
+  "poll_seconds": 300,
+  "tier": 2
+ },
+ {
+  "name": "GDACS Global Disaster Alerts (24h)",
+  "url": "https://www.gdacs.org/xml/rss_24h.xml",
+  "format": "rss",
+  "category": "hazard",
+  "region": "global",
+  "parse_notes": "RSS with gdacs: namespace. item: title, link, pubDate, gdacs:alertlevel (Green/Orange/Red), gdacs:eventtype (EQ/TC/FL/VO/DR/WF), gdacs:country, geo:Point lat/long. 14 items at test. Full 7-day feed: https://www.gdacs.org/xml/rss_7d.xml (406 items); default https://www.gdacs.org/xml/rss.xml (231 items). Filter alertlevel Orange/Red for signal.",
+  "poll_seconds": 600,
+  "tier": 1
+ },
+ {
+  "name": "USGS Volcano Notices - Elevated Volcanoes",
+  "url": "https://volcanoes.usgs.gov/hans-public/api/volcano/getElevatedVolcanoes",
+  "format": "json",
+  "category": "hazard",
+  "region": "north_america",
+  "parse_notes": "JSON array (3 at test): volcano_name, obs_abbr, color_code (GREEN/YELLOW/ORANGE/RED), alert_level (NORMAL/ADVISORY/WATCH/WARNING), sent_utc, sent_unixtime, notice_url, notice_data. Diff on notice_identifier.",
+  "poll_seconds": 900,
+  "tier": 2
+ },
+ {
+  "name": "Smithsonian GVP Weekly Volcanic Activity Report",
+  "url": "https://volcano.si.edu/news/WeeklyVolcanoRSS.xml",
+  "format": "rss",
+  "category": "hazard",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. Weekly cadence (27 items at test). Titles like 'Krakatau (Indonesia) - Report for 8 October-14 October 2026'. Low-frequency, context only.",
+  "poll_seconds": 21600,
+  "tier": 3
+ },
+ {
+  "name": "NHC Atlantic Tropical Weather Outlook",
+  "url": "https://www.nhc.noaa.gov/index-at.xml",
+  "format": "xml",
+  "category": "hazard",
+  "region": "north_america",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. Only 2 items at test (outlook + any active-storm advisories; storms appear as additional items with nhc: namespace). Eastern Pacific: https://www.nhc.noaa.gov/index-ep.xml. Item count grows during active storms.",
+  "poll_seconds": 900,
+  "tier": 2
+ },
+ {
+  "name": "Pacific Tsunami Warning Center - Hawaii/Pacific/Caribbean (PHEB)",
+  "url": "https://www.tsunami.gov/events/xml/PHEBAtom.xml",
+  "format": "atom",
+  "category": "hazard",
+  "region": "global",
+  "parse_notes": "Atom: feed/entry -> title, link[@href], updated, summary. Atom with georss. Latest bulletin only (1 entry at test; title is bulletin type e.g. TSUNAMI INFORMATION STATEMENT). Entry holds latest message; feed top-level title/updated reflect message type. Watch for WARNING/ADVISORY/WATCH in title/summary.",
+  "poll_seconds": 120,
+  "tier": 1
+ },
+ {
+  "name": "National Tsunami Warning Center - Alaska/West Coast (PAAQ)",
+  "url": "https://www.tsunami.gov/events/xml/PAAQAtom.xml",
+  "format": "atom",
+  "category": "hazard",
+  "region": "north_america",
+  "parse_notes": "Same schema as PHEB, covers US West Coast, Alaska, Canada. 1 entry at test.",
+  "poll_seconds": 120,
+  "tier": 1
+ },
+ {
+  "name": "NASA EONET Open Events",
+  "url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=open&limit=20",
+  "format": "json",
+  "category": "hazard",
+  "region": "global",
+  "parse_notes": "Despite content-type, body is JSON: events[]: id, title, link, categories[].id (wildfires, severeStorms, volcanoes, floods...), geometry[] (date, coordinates, magnitudeValue/Unit). Open events list (storms, fires, volcanoes). NASA FIRMS direct fire data needs a free MAP_KEY (not tested); EONET is the keyless alternative.",
+  "poll_seconds": 1800,
+  "tier": 3
+ },
+ {
+  "name": "UK Met Office Weather Warnings",
+  "url": "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK",
+  "format": "atom",
+  "category": "hazard",
+  "region": "europe",
+  "parse_notes": "Content-type atom, root is RSS 2.0: channel/item -> title (e.g. 'Yellow warning of rain...'), link, pubDate, description. Items appear only when warnings active (verify per poll; 0 items valid).",
+  "poll_seconds": 900,
+  "tier": 3
+ },
+ {
+  "name": "CISA Known Exploited Vulnerabilities Catalog",
+  "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+  "format": "json",
+  "category": "cyber",
+  "region": "global",
+  "parse_notes": "vulnerabilities[] (1781 at test; ~1.8MB): cveID, vendorProject, product, vulnerabilityName, dateAdded (YYYY-MM-DD), shortDescription, requiredAction, dueDate, knownRansomwareCampaignUse. Poll with If-Modified-Since/ETag; diff by cveID; top-level dateReleased/count. NOTE: CISA advisory RSS (cisa.gov/cybersecurity-advisories/all.xml) returns 403 Akamai for curl even with a browser UA, so excluded.",
+  "poll_seconds": 3600,
+  "tier": 1
+ },
+ {
+  "name": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/feed/",
+  "format": "rss",
+  "category": "cyber",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 15 items; category tags; fresh within minutes.",
+  "poll_seconds": 600,
+  "tier": 1
+ },
+ {
+  "name": "The Record by Recorded Future News",
+  "url": "https://therecord.media/feed",
+  "format": "rss",
+  "category": "cyber",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 5 items only at test; small feed.",
+  "poll_seconds": 900,
+  "tier": 1
+ },
+ {
+  "name": "KrebsOnSecurity",
+  "url": "https://krebsonsecurity.com/feed/",
+  "format": "rss",
+  "category": "cyber",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 10 items; low frequency (days). content:encoded has full HTML.",
+  "poll_seconds": 3600,
+  "tier": 2
+ },
+ {
+  "name": "DataBreaches.net",
+  "url": "https://databreaches.net/feed/",
+  "format": "rss",
+  "category": "cyber",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 10 items; breach/ransomware news; frequent.",
+  "poll_seconds": 1800,
+  "tier": 2
+ },
+ {
+  "name": "SecurityWeek",
+  "url": "https://feeds.feedburner.com/securityweek",
+  "format": "rss",
+  "category": "cyber",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 10 items (Feedburner).",
+  "poll_seconds": 900,
+  "tier": 2
+ },
+ {
+  "name": "The Hacker News",
+  "url": "https://feeds.feedburner.com/TheHackersNews",
+  "format": "rss",
+  "category": "cyber",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 50 items (Feedburner).",
+  "poll_seconds": 900,
+  "tier": 2
+ },
+ {
+  "name": "Dark Reading",
+  "url": "https://www.darkreading.com/rss.xml",
+  "format": "rss",
+  "category": "cyber",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 50 items.",
+  "poll_seconds": 1800,
+  "tier": 3
+ },
+ {
+  "name": "UK NCSC News/Alerts",
+  "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+  "format": "rss",
+  "category": "cyber",
+  "region": "europe",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 20 items; mixed news/guidance/alerts.",
+  "poll_seconds": 3600,
+  "tier": 3
+ },
+ {
+  "name": "FAA NAS Airport Status (delays/closures)",
+  "url": "https://nasstatus.faa.gov/api/airport-status-information",
+  "format": "xml",
+  "category": "aviation",
+  "region": "north_america",
+  "parse_notes": "XML root AIRPORT_STATUS_INFORMATION: Update_Time, then Delay_type blocks: 'Ground Delay Programs' (Ground_Delay: ARPT, Reason, Avg, Max), 'General Arrival/Departure Delay Info', 'Airport Closures' (verified 4 Delay_type blocks at test). Alert on new Ground_Stop / Closure entries and many simultaneous GDPs. FlightAware has no free feed (AeroAPI is paid, key required); not tested.",
+  "poll_seconds": 300,
+  "tier": 1
+ },
+ {
+  "name": "WHO Disease Outbreak News (API)",
+  "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&$top=10&$orderby=PublicationDateAndTime%20desc",
+  "format": "json",
+  "category": "health",
+  "region": "global",
+  "parse_notes": "OData JSON, not RSS (the old rss.xml URL 404s). value[]: Title, PublicationDateAndTime (UTC), DonId (e.g. 2026-DON626), UrlName, ItemDefaultUrl, Summary (HTML), Overview. Link = https://www.who.int/emergencies/disease-outbreak-news/item/ + UrlName (path from ItemDefaultUrl; verify prefix on first use). 3 records returned at $top=3.",
+  "poll_seconds": 3600,
+  "tier": 1
+ },
+ {
+  "name": "ECDC Epidemiological Updates",
+  "url": "https://www.ecdc.europa.eu/en/taxonomy/term/1310/feed",
+  "format": "rss",
+  "category": "health",
+  "region": "europe",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 10 items; threat reports (Ebola, chikungunya). Latest item dated 2026-10-19 at test: low-frequency.",
+  "poll_seconds": 7200,
+  "tier": 2
+ },
+ {
+  "name": "CDC Online Newsroom",
+  "url": "https://tools.cdc.gov/api/v2/resources/media/132608.rss",
+  "format": "rss",
+  "category": "health",
+  "region": "north_america",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 1844 items, NOT sorted by date (oldest first elements mixed); sort client-side by pubDate and keep top N. CDC HAN has no working RSS found (emergency.cdc.gov/han/rss.xml returns HTML; cdc.gov/han RSS 403); HAN is email/web only.",
+  "poll_seconds": 7200,
+  "tier": 3
+ },
+ {
+  "name": "US State Dept Travel Advisories",
+  "url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "format": "rss",
+  "category": "government",
+  "region": "global",
+  "parse_notes": "RSS 218 items (one per country): title 'Iran - Level 4: Do Not Travel', link, dc:date, description HTML. Parse 'Level N' from title; detect level changes by diffing per country. Includes Travel Alerts (Worldwide Caution etc).",
+  "poll_seconds": 3600,
+  "tier": 1
+ },
+ {
+  "name": "White House News",
+  "url": "https://www.whitehouse.gov/news/feed/",
+  "format": "rss",
+  "category": "government",
+  "region": "north_america",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 30 items. Old /briefing-room/feed/ returns 404; this is the current path.",
+  "poll_seconds": 900,
+  "tier": 1
+ },
+ {
+  "name": "US DoD / defense.gov News",
+  "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10",
+  "format": "rss",
+  "category": "government",
+  "region": "north_america",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 10 items. Raise max= for more. ContentType=1 is news articles (Site 945 = defense.gov).",
+  "poll_seconds": 900,
+  "tier": 2
+ },
+ {
+  "name": "UN News - Global (English)",
+  "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "format": "rss",
+  "category": "government",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 30 items. Server returns gzip regardless; send Accept-Encoding gzip (curl --compressed).",
+  "poll_seconds": 1800,
+  "tier": 2
+ },
+ {
+  "name": "IAEA Top News",
+  "url": "https://www.iaea.org/feeds/topnews",
+  "format": "rss",
+  "category": "nuclear",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 15 items; includes 'Update NNN - IAEA Director General Statement on Situation in Ukraine' (Zaporizhzhia etc.). High value for nuclear safety.",
+  "poll_seconds": 1800,
+  "tier": 1
+ },
+ {
+  "name": "UK FCDO Foreign Travel Advice",
+  "url": "https://www.gov.uk/foreign-travel-advice.atom",
+  "format": "atom",
+  "category": "government",
+  "region": "global",
+  "parse_notes": "Atom: feed/entry -> title, link[@href], updated, summary. 20 entries; one per country updated; entry title = country; updated = last change; summary has change description. Per-country: https://www.gov.uk/foreign-travel-advice/<country>.atom.",
+  "poll_seconds": 3600,
+  "tier": 2
+ },
+ {
+  "name": "Safecast Radiation Measurements (query)",
+  "url": "https://api.safecast.org/measurements.json?captured_after=2026-11-10&per_page=50&order=captured_at+desc",
+  "format": "json",
+  "category": "nuclear",
+  "region": "global",
+  "parse_notes": "JSON array: value, unit (cpm), captured_at, latitude, longitude, device_id. Crowdsourced; set captured_after dynamically (24h ago) and optionally distance=&latitude=&longitude=. Default (no captured_after) returns years-old data. Sparse, baseline ~15-60 cpm; alert on sharp multiples across multiple devices only. No EPA RadNet machine-readable feed found (epa.gov/radnet is an HTML portal; data via CDX/Envirofacts not tested).",
+  "poll_seconds": 3600,
+  "tier": 3
+ },
+ {
+  "name": "Federal Reserve - All Press Releases",
+  "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+  "format": "rss",
+  "category": "markets",
+  "region": "north_america",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 20 items. Monetary-only feed: https://www.federalreserve.gov/feeds/press_monetary.xml (15 items, FOMC statements).",
+  "poll_seconds": 600,
+  "tier": 1
+ },
+ {
+  "name": "SEC Press Releases",
+  "url": "https://www.sec.gov/news/pressreleases.rss",
+  "format": "rss",
+  "category": "markets",
+  "region": "north_america",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 25 items. SEC requires identifying UA (set).",
+  "poll_seconds": 1800,
+  "tier": 2,
+  "headers": {
+   "User-Agent": "SITREP/1.0 (personal news reader)"
+  }
+ },
+ {
+  "name": "CNBC Top News",
+  "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+  "format": "rss",
+  "category": "markets",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 30 items; fresh to the minute. Alt breaking-news id: https://www.cnbc.com/id/100727362/device/rss/rss.html (30 items).",
+  "poll_seconds": 300,
+  "tier": 1
+ },
+ {
+  "name": "Cloudflare Status",
+  "url": "https://www.cloudflarestatus.com/history.atom",
+  "format": "atom",
+  "category": "infra_status",
+  "region": "global",
+  "parse_notes": "Atom: feed/entry -> title, link[@href], updated, summary. 25 entries (history.rss also works). Note incident titles can be future-dated scheduled maintenance (e.g. 'MNL (Manila) on 2026-11-24'); filter titles by status words (Investigating/Identified/Resolved) in content. JSON API: https://www.cloudflarestatus.com/api/v2/incidents.json (200, valid).",
+  "poll_seconds": 300,
+  "tier": 1
+ },
+ {
+  "name": "AWS Health - all services",
+  "url": "https://status.aws.amazon.com/rss/all.rss",
+  "format": "rss",
+  "category": "infra_status",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 38 items; title 'Service disruption: ...', per-service/region feeds e.g. https://status.aws.amazon.com/rss/ec2-us-east-1.rss. Last item dated 2026-09-15 at test; quiet when AWS healthy.",
+  "poll_seconds": 300,
+  "tier": 1
+ },
+ {
+  "name": "Google Cloud Status (Atom)",
+  "url": "https://status.cloud.google.com/en/feed.atom",
+  "format": "atom",
+  "category": "infra_status",
+  "region": "global",
+  "parse_notes": "Atom: feed/entry -> title, link[@href], updated, summary. 1 entry at test (last updated 2026-11-05).",
+  "poll_seconds": 300,
+  "tier": 1
+ },
+ {
+  "name": "Google Cloud Status (JSON incidents)",
+  "url": "https://status.cloud.google.com/incidents.json",
+  "format": "json",
+  "category": "infra_status",
+  "region": "global",
+  "parse_notes": "JSON array (8 at test): id, begin, end, severity, service_name, external_desc, most_recent_update, status_impact, affected_products[]. Open incident = no `end`.",
+  "poll_seconds": 300,
+  "tier": 2
+ },
+ {
+  "name": "GitHub Status",
+  "url": "https://www.githubstatus.com/history.rss",
+  "format": "rss",
+  "category": "infra_status",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 25 items; Statuspage format (all Statuspage sites expose /history.rss).",
+  "poll_seconds": 300,
+  "tier": 2
+ },
+ {
+  "name": "OpenAI Status",
+  "url": "https://status.openai.com/history.rss",
+  "format": "rss",
+  "category": "infra_status",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 104 items. Useful for AI-provider outage tracking.",
+  "poll_seconds": 300,
+  "tier": 2
+ },
+ {
+  "name": "Anthropic/Claude Status",
+  "url": "https://status.claude.com/history.rss",
+  "format": "rss",
+  "category": "infra_status",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 25 items.",
+  "poll_seconds": 300,
+  "tier": 2
+ },
+ {
+  "name": "PayPal Status",
+  "url": "https://www.paypal-status.com/feed/rss",
+  "format": "rss",
+  "category": "markets",
+  "region": "global",
+  "parse_notes": "RSS 2.0: channel/item -> title, link, pubDate, description. 20 items; titles like 'Detected Resolved: Impact to Checkout and Multiple API's'. Payment-processor stress signal.",
+  "poll_seconds": 600,
+  "tier": 2
+ },
+ {
+  "name": "IODA Internet Outage Events (Georgia Tech)",
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/events?from={unix_now-86400}&until={unix_now}&limit=20",
+  "format": "json",
+  "category": "infra_status",
+  "region": "global",
+  "parse_notes": "from/until are REQUIRED unix epoch seconds (substitute at runtime). data[]: location (e.g. 'asn/18885', 'country/IR'), location_name, start, duration, datasource (bgp/ping-slash24/merit-nt), score, status. Filter location prefix 'country/' and large score for national-scale outages. No key. Slow (~10s).",
+  "poll_seconds": 900,
+  "tier": 2
+ },
+ {
+  "name": "GDELT DOC 2.0 API (article firehose)",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query={query}&mode=artlist&format=json&maxrecords=50&timespan=1h&sort=datedesc",
+  "format": "json",
+  "category": "firehose",
+  "region": "global",
+  "parse_notes": "Verified 200 with query=Ukraine&timespan=1d: {articles:[{url,title,seendate 'YYYYMMDDTHHMMSSZ',domain,language,sourcecountry,socialimage}]}. Params: query (supports quotes, sourcelang:eng, sourcecountry:US, domain:, theme:), timespan (e.g. 15min,1h,1d,1week), maxrecords<=250, sort=datedesc|hybridrel, mode=artlist|timelinevol|timelinetone. RATE LIMIT: 1 request per 5 seconds; bursts return HTTP 429 with a plain-text body (not JSON) and zero-result queries return literally '{}' -- handle both. Index updates every 15 min. Tier 1 as discovery layer.",
+  "poll_seconds": 900,
+  "tier": 1
+ }
+]

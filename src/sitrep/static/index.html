@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; connect-src 'self'; img-src 'self' data:">
+  <title>SITREP</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <h1 class="wordmark">SITREP</h1>
+        <div class="search-container">
+          <input type="search"
+                 class="search-input"
+                 id="searchInput"
+                 placeholder="Search clusters..."
+                 aria-label="Search clusters"
+                 autocomplete="off">
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="status-pill" id="llmPill">
+          LLM: <span class="status-pill-value" id="llmValue">--</span>
+        </span>
+        <span class="status-pill" id="feedsPill">
+          Feeds: <span class="status-pill-value" id="feedsValue">--</span>
+        </span>
+        <span class="status-pill" id="budgetPill">
+          Budget: <span class="status-pill-value" id="budgetValue">--</span>
+        </span>
+        <span class="status-pill" id="xPill">
+          X: <span class="status-pill-value" id="xValue">--</span>
+        </span>
+        <span class="sse-dot connecting" id="sseDot" title="SSE connection: connecting"></span>
+      </div>
+    </header>
+
+    <!-- Breaking Ticker -->
+    <div class="ticker" aria-label="Breaking news" aria-live="polite">
+      <div class="ticker-track" id="tickerTrack">
+        <span class="ticker-empty" id="tickerEmpty">No breaking events</span>
+      </div>
+    </div>
+
+    <!-- Main 3-Column Grid (dashboard view) -->
+    <div class="main-grid" id="mainView">
+
+      <!-- Filters Column -->
+      <aside class="filters-column" id="filtersCol" aria-label="Filters">
+        <h2 class="panel-title">Filters</h2>
+
+        <div class="filter-group">
+          <span class="filter-label">Region</span>
+          <div class="chip-group" id="regionChips" role="group" aria-label="Region filter"></div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="categorySelect">Category</label>
+          <select class="filter-select" id="categorySelect">
+            <option value="">All categories</option>
+            <option value="conflict">Conflict</option>
+            <option value="terror">Terror</option>
+            <option value="disaster_natural">Natural Disaster</option>
+            <option value="weather">Weather</option>
+            <option value="accident">Accident</option>
+            <option value="crime">Crime</option>
+            <option value="politics">Politics</option>
+            <option value="economy_markets">Economy / Markets</option>
+            <option value="health">Health</option>
+            <option value="cyber">Cyber</option>
+            <option value="tech">Tech</option>
+            <option value="science">Science</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="minSourcesInput">Min independent sources</label>
+          <input type="number"
+                 class="filter-number"
+                 id="minSourcesInput"
+                 min="0"
+                 max="99"
+                 value="0"
+                 aria-label="Minimum independent sources">
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="minSevSelect">Min severity</label>
+          <select class="filter-select" id="minSevSelect">
+            <option value="1">1 - Routine</option>
+            <option value="2">2 - Notable</option>
+            <option value="3">3 - Significant</option>
+            <option value="4">4 - Major</option>
+            <option value="5">5 - Extreme</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-toggle">
+            <input type="checkbox" id="hideStateCheck">
+            <span>Hide state media</span>
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-toggle">
+            <input type="checkbox" id="hideXCheck">
+            <span>Hide X-only</span>
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Sort</span>
+          <div class="sort-buttons" id="sortButtons" role="group" aria-label="Sort order">
+            <button class="sort-btn active" data-sort="rank" type="button">Rank</button>
+            <button class="sort-btn" data-sort="recent" type="button">Recent</button>
+            <button class="sort-btn" data-sort="severity" type="button">Severity</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-toggle">
+            <input type="checkbox" id="notifyCheck">
+            <span>Notifications (sev 4+)</span>
+          </label>
+        </div>
+      </aside>
+
+      <!-- Board Column -->
+      <section class="board-column" id="boardCol" aria-label="Cluster board">
+        <div class="board-header">
+          <h2 class="panel-title" id="boardTitle">Clusters</h2>
+          <button class="update-pill hidden"
+                  id="updatePill"
+                  type="button"
+                  aria-live="polite"></button>
+        </div>
+        <div class="board-list" id="boardList" role="feed" aria-label="News clusters">
+          <div class="loading-state" id="boardLoading">Loading clusters...</div>
+        </div>
+      </section>
+
+      <!-- Right Column -->
+      <aside class="right-column" id="rightCol" aria-label="Situation brief and alerts">
+
+        <!-- Brief Panel -->
+        <div class="brief-panel" id="briefPanel">
+          <h2 class="panel-title">Situation Brief</h2>
+          <div id="briefContent">
+            <div class="loading-state" id="briefLoading">Waiting for brief...</div>
+          </div>
+        </div>
+
+        <!-- Alert Panel -->
+        <div class="alert-panel" id="alertPanel">
+          <div class="alert-tabs" role="tablist" aria-label="Alert type tabs">
+            <button class="alert-tab active" role="tab" data-type="quake"
+                    aria-selected="true" type="button">Quakes</button>
+            <button class="alert-tab" role="tab" data-type="nws"
+                    aria-selected="false" type="button">NWS</button>
+            <button class="alert-tab" role="tab" data-type="cyber"
+                    aria-selected="false" type="button">Cyber</button>
+            <button class="alert-tab" role="tab" data-type="gdacs"
+                    aria-selected="false" type="button">GDACS</button>
+            <button class="alert-tab" role="tab" data-type="other"
+                    aria-selected="false" type="button">Other</button>
+          </div>
+          <div class="alert-content" id="alertContent" role="tabpanel">
+            <div class="loading-state" id="alertLoading">Loading alerts...</div>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+
+    <!-- Sources Health View (shown when hash = #/sources) -->
+    <div class="sources-view hidden" id="sourcesView">
+      <div class="sources-header">
+        <div>
+          <h2 class="panel-title">Source Health</h2>
+          <a href="#" class="sources-back" id="sourcesBack">Back to dashboard</a>
+        </div>
+        <div class="sources-filters">
+          <label class="filter-toggle">
+            <input type="checkbox" id="sourcesStaleOnly">
+            <span>Stale / dormant only</span>
+          </label>
+        </div>
+      </div>
+      <div class="sources-table-wrap">
+        <table class="sources-table" id="sourcesTable">
+          <thead>
+            <tr>
+              <th data-col="name">Name</th>
+              <th data-col="tier">Tier</th>
+              <th data-col="state_flag">State</th>
+              <th data-col="interval_s">Interval</th>
+              <th data-col="last_ok_at">Last OK</th>
+              <th data-col="uptime">7d Up%</th>
+              <th data-col="items_day">Items/d</th>
+              <th data-col="p95">p95 ms</th>
+              <th data-col="feed_state">Status</th>
+              <th data-col="actions">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="sourcesBody"></tbody>
+        </table>
+      </div>
+      <div class="loading-state hidden" id="sourcesLoading">Loading sources...</div>
+      <div class="error-state hidden" id="sourcesError">Failed to load sources.</div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <a href="#/sources" id="sourcesLink">Source Health</a>
+      <span class="footer-version" id="footerVersion">v0.1.0</span>
+    </footer>
+
+    <!-- Reconnecting badge -->
+    <div class="reconnecting-badge hidden"
+         id="reconnectBadge"
+         aria-live="assertive">Reconnecting...</div>
+
+  </div>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

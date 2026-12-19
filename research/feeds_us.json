@@ -1,0 +1,3722 @@
+[
+ {
+  "name": "NPR News",
+  "url": "https://feeds.npr.org/1001/rss.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "NPR Politics",
+  "url": "https://feeds.npr.org/1014/rss.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "NPR World",
+  "url": "https://feeds.npr.org/1004/rss.xml",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "PBS NewsHour Headlines",
+  "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "PBS NewsHour Politics",
+  "url": "https://www.pbs.org/newshour/feeds/rss/politics",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "PBS NewsHour World",
+  "url": "https://www.pbs.org/newshour/feeds/rss/world",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "ABC News Top Stories",
+  "url": "https://abcnews.go.com/abcnews/topstories",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "ABC News US",
+  "url": "https://abcnews.go.com/abcnews/usheadlines",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "ABC News Politics",
+  "url": "https://abcnews.go.com/abcnews/politicsheadlines",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "ABC News International",
+  "url": "https://abcnews.go.com/abcnews/internationalheadlines",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "CBS News Latest",
+  "url": "https://www.cbsnews.com/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "CBS News US",
+  "url": "https://www.cbsnews.com/latest/rss/us",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "CBS News Politics",
+  "url": "https://www.cbsnews.com/latest/rss/politics",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "CBS News World",
+  "url": "https://www.cbsnews.com/latest/rss/world",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "NBC News Top Stories",
+  "url": "https://feeds.nbcnews.com/nbcnews/public/news",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "NBC News US",
+  "url": "https://feeds.nbcnews.com/nbcnews/public/us-news",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "NBC News Politics",
+  "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "NBC News World",
+  "url": "https://feeds.nbcnews.com/nbcnews/public/world",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "CNN Top Stories",
+  "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "CNN World",
+  "url": "http://rss.cnn.com/rss/cnn_world.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "CNN US",
+  "url": "http://rss.cnn.com/rss/cnn_us.rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "CNN Politics",
+  "url": "http://rss.cnn.com/rss/cnn_allpolitics.rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Fox News Latest",
+  "url": "https://moxie.foxnews.com/google-publisher/latest.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Fox News World",
+  "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "Fox News Politics",
+  "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Fox News US",
+  "url": "https://moxie.foxnews.com/google-publisher/us.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "NYT Home Page",
+  "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "NYT World",
+  "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "NYT US",
+  "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "NYT Politics",
+  "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "NYT Business",
+  "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "Washington Post Politics",
+  "url": "https://feeds.washingtonpost.com/rss/politics",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Washington Post National",
+  "url": "https://feeds.washingtonpost.com/rss/national",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Washington Post World",
+  "url": "https://feeds.washingtonpost.com/rss/world",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "WSJ World News",
+  "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "WSJ Markets",
+  "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "The Hill News",
+  "url": "https://thehill.com/news/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "The Hill Homenews",
+  "url": "https://thehill.com/homenews/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Bloomberg Markets",
+  "url": "https://feeds.bloomberg.com/markets/news.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "Bloomberg Politics",
+  "url": "https://feeds.bloomberg.com/politics/news.rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Bloomberg Technology",
+  "url": "https://feeds.bloomberg.com/technology/news.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "tech"
+  ]
+ },
+ {
+  "name": "CNBC Top News",
+  "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "CNBC World",
+  "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "CNBC Politics",
+  "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000113",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "MarketWatch Top Stories",
+  "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "MarketWatch Real-time",
+  "url": "https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "Military Times",
+  "url": "https://www.militarytimes.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Military Times Pentagon",
+  "url": "https://www.militarytimes.com/arc/outboundfeeds/rss/category/pentagon/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Defense News",
+  "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Breaking Defense",
+  "url": "https://breakingdefense.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "The War Zone",
+  "url": "https://www.twz.com/feed",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Federal News Network",
+  "url": "https://federalnewsnetwork.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "government"
+  ]
+ },
+ {
+  "name": "Roll Call",
+  "url": "https://rollcall.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Time",
+  "url": "https://time.com/feed/",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "The Intercept",
+  "url": "https://theintercept.com/feed/?rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "investigative"
+  ]
+ },
+ {
+  "name": "ProPublica",
+  "url": "https://feeds.propublica.org/propublica/main",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "investigative"
+  ]
+ },
+ {
+  "name": "Reason",
+  "url": "https://reason.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "The Dispatch",
+  "url": "https://thedispatch.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Semafor",
+  "url": "https://www.semafor.com/rss.xml",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Reddit r/worldnews new",
+  "url": "https://www.reddit.com/r/worldnews/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "Reddit r/news new",
+  "url": "https://www.reddit.com/r/news/new/.rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Reddit r/breakingnews new",
+  "url": "https://www.reddit.com/r/breakingnews/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Reddit r/geopolitics",
+  "url": "https://www.reddit.com/r/geopolitics/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "geopolitics"
+  ]
+ },
+ {
+  "name": "Reddit r/UkraineWarVideoReport",
+  "url": "https://www.reddit.com/r/UkraineWarVideoReport/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "conflict"
+  ]
+ },
+ {
+  "name": "Reddit r/CredibleDefense",
+  "url": "https://www.reddit.com/r/CredibleDefense/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Reddit r/inthenews",
+  "url": "https://www.reddit.com/r/inthenews/new/.rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Reddit r/politics",
+  "url": "https://www.reddit.com/r/politics/new/.rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Reddit r/OSINT",
+  "url": "https://www.reddit.com/r/OSINT/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "osint"
+  ]
+ },
+ {
+  "name": "Hacker News Front Page",
+  "url": "https://hnrss.org/frontpage",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "tech"
+  ]
+ },
+ {
+  "name": "Hacker News Newest",
+  "url": "https://hnrss.org/newest?points=100",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "tech"
+  ]
+ },
+ {
+  "name": "Hacker News Official",
+  "url": "https://news.ycombinator.com/rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "tech"
+  ]
+ },
+ {
+  "name": "Google News Top Stories US",
+  "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Google News World",
+  "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "world"
+  ]
+ },
+ {
+  "name": "Google News US",
+  "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Google News Business",
+  "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "Google News Technology",
+  "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "tech"
+  ]
+ },
+ {
+  "name": "Google News Science",
+  "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "science"
+  ]
+ },
+ {
+  "name": "Google News Health",
+  "url": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "health"
+  ]
+ },
+ {
+  "name": "Google News Search when 1h",
+  "url": "https://news.google.com/rss/search?q=breaking+when:1h&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "breaking"
+  ]
+ },
+ {
+  "name": "Google News Search military",
+  "url": "https://news.google.com/rss/search?q=military+OR+pentagon+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Google News Search cyberattack",
+  "url": "https://news.google.com/rss/search?q=cyberattack+OR+ransomware+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "cyber"
+  ]
+ },
+ {
+  "name": "Google News Politics",
+  "url": "https://news.google.com/rss/topics/CAAqIQgKIhtDQkFTRGdvSUwyMHZNRFZ4ZERBU0FtVnVLQUFQAQ?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Bing News RSS",
+  "url": "https://www.bing.com/news/search?q=breaking+news&format=rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "breaking"
+  ]
+ },
+ {
+  "name": "Bellingcat",
+  "url": "https://www.bellingcat.com/feed/",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "osint",
+  "lang": "en",
+  "topics": [
+   "osint"
+  ]
+ },
+ {
+  "name": "Long War Journal",
+  "url": "https://www.longwarjournal.org/feed",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "osint",
+  "lang": "en",
+  "topics": [
+   "terrorism"
+  ]
+ },
+ {
+  "name": "War on the Rocks",
+  "url": "https://warontherocks.com/feed/",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "osint",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "LA Times",
+  "url": "https://www.latimes.com/local/rss2.0.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Los Angeles",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "LA Times California",
+  "url": "https://www.latimes.com/california/rss2.0.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Los Angeles",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Chicago Sun-Times",
+  "url": "https://chicago.suntimes.com/rss/index.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "IL",
+  "metro": "Chicago",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Seattle Times",
+  "url": "https://www.seattletimes.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "WA",
+  "metro": "Seattle",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Seattle Times Local",
+  "url": "https://www.seattletimes.com/seattle-news/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "WA",
+  "metro": "Seattle",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Boston Globe",
+  "url": "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "MA",
+  "metro": "Boston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Boston Globe Metro",
+  "url": "https://www.bostonglobe.com/metro/?outputType=rss",
+  "region": "north_america",
+  "country": "US",
+  "state": "MA",
+  "metro": "Boston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Star Tribune",
+  "url": "https://www.startribune.com/local/index.rss2",
+  "region": "north_america",
+  "country": "US",
+  "state": "MN",
+  "metro": "Minneapolis",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Star Tribune All",
+  "url": "https://www.startribune.com/rss/",
+  "region": "north_america",
+  "country": "US",
+  "state": "MN",
+  "metro": "Minneapolis",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Las Vegas Review-Journal",
+  "url": "https://www.reviewjournal.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "NV",
+  "metro": "Las Vegas",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "The Oregonian",
+  "url": "https://www.oregonlive.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "OR",
+  "metro": "Portland",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NY Post",
+  "url": "https://nypost.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "NY",
+  "metro": "New York",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "The City NYC",
+  "url": "https://www.thecity.nyc/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "NY",
+  "metro": "New York",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Gothamist",
+  "url": "https://gothamist.com/feed",
+  "region": "north_america",
+  "country": "US",
+  "state": "NY",
+  "metro": "New York",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Washington Post Local",
+  "url": "https://feeds.washingtonpost.com/rss/local",
+  "region": "north_america",
+  "country": "US",
+  "state": "DC",
+  "metro": "Washington",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "St. Louis Post-Dispatch",
+  "url": "https://www.stltoday.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
+  "region": "north_america",
+  "country": "US",
+  "state": "MO",
+  "metro": "St. Louis",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Pittsburgh Post-Gazette",
+  "url": "https://www.post-gazette.com/rss/local",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Pittsburgh",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Cleveland.com",
+  "url": "https://www.cleveland.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "OH",
+  "metro": "Cleveland",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Texas Tribune",
+  "url": "https://www.texastribune.org/feeds/main/",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Austin",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Honolulu Star-Advertiser",
+  "url": "https://www.staradvertiser.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "HI",
+  "metro": "Honolulu",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Anchorage Daily News",
+  "url": "https://www.adn.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "AK",
+  "metro": "Anchorage",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Richmond Times-Dispatch",
+  "url": "https://richmond.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
+  "region": "north_america",
+  "country": "US",
+  "state": "VA",
+  "metro": "Richmond",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "LAist",
+  "url": "https://laist.com/index.rss",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Los Angeles",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "WBEZ Chicago",
+  "url": "https://www.wbez.org/rss/index.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "IL",
+  "metro": "Chicago",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "WBUR Boston",
+  "url": "https://www.wbur.org/feed",
+  "region": "north_america",
+  "country": "US",
+  "state": "MA",
+  "metro": "Boston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "WHYY Philadelphia",
+  "url": "https://whyy.org/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Philadelphia",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Houston Public Media",
+  "url": "https://www.houstonpublicmedia.org/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Houston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "WAMU DC",
+  "url": "https://wamu.org/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "DC",
+  "metro": "Washington",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "KOIN Portland",
+  "url": "https://www.koin.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "OR",
+  "metro": "Portland",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "KGW Portland",
+  "url": "https://www.kgw.com/feeds/syndication/rss/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "OR",
+  "metro": "Portland",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "WSB-TV Atlanta",
+  "url": "https://www.wsbtv.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "GA",
+  "metro": "Atlanta",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "WFAA Dallas",
+  "url": "https://www.wfaa.com/feeds/syndication/rss/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Dallas",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "KHOU Houston",
+  "url": "https://www.khou.com/feeds/syndication/rss/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Houston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "KING 5 Seattle",
+  "url": "https://www.king5.com/feeds/syndication/rss/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "WA",
+  "metro": "Seattle",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "9News Denver",
+  "url": "https://www.9news.com/feeds/syndication/rss/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "CO",
+  "metro": "Denver",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "ABC7 Los Angeles",
+  "url": "https://abc7.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Los Angeles",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "ABC7 Chicago",
+  "url": "https://abc7chicago.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "IL",
+  "metro": "Chicago",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "ABC7 New York",
+  "url": "https://abc7ny.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "NY",
+  "metro": "New York",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "ABC13 Houston",
+  "url": "https://abc13.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Houston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "6abc Philadelphia",
+  "url": "https://6abc.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Philadelphia",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "ABC11 Raleigh",
+  "url": "https://abc11.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "NC",
+  "metro": "Raleigh",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "ABC7 SF KGO",
+  "url": "https://abc7news.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "San Francisco",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC4 Washington",
+  "url": "https://www.nbcwashington.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "DC",
+  "metro": "Washington",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC New York",
+  "url": "https://www.nbcnewyork.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "NY",
+  "metro": "New York",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC Chicago",
+  "url": "https://www.nbcchicago.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "IL",
+  "metro": "Chicago",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC Los Angeles",
+  "url": "https://www.nbclosangeles.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Los Angeles",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC Bay Area",
+  "url": "https://www.nbcbayarea.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "San Francisco",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC Boston",
+  "url": "https://www.nbcboston.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "MA",
+  "metro": "Boston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC Philadelphia",
+  "url": "https://www.nbcphiladelphia.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Philadelphia",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC DFW",
+  "url": "https://www.nbcdfw.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Dallas",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC Miami",
+  "url": "https://www.nbcmiami.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Miami",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NBC San Diego",
+  "url": "https://www.nbcsandiego.com/news/local/?rss=y",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "San Diego",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News New York",
+  "url": "https://www.cbsnews.com/newyork/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "NY",
+  "metro": "New York",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Los Angeles",
+  "url": "https://www.cbsnews.com/losangeles/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Los Angeles",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Chicago",
+  "url": "https://www.cbsnews.com/chicago/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "IL",
+  "metro": "Chicago",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Boston",
+  "url": "https://www.cbsnews.com/boston/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "MA",
+  "metro": "Boston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Philadelphia",
+  "url": "https://www.cbsnews.com/philadelphia/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Philadelphia",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Texas",
+  "url": "https://www.cbsnews.com/texas/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Dallas",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Miami",
+  "url": "https://www.cbsnews.com/miami/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Miami",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Bay Area",
+  "url": "https://www.cbsnews.com/sanfrancisco/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "San Francisco",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Colorado",
+  "url": "https://www.cbsnews.com/colorado/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "CO",
+  "metro": "Denver",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Minnesota",
+  "url": "https://www.cbsnews.com/minnesota/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "MN",
+  "metro": "Minneapolis",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Detroit",
+  "url": "https://www.cbsnews.com/detroit/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "MI",
+  "metro": "Detroit",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Baltimore",
+  "url": "https://www.cbsnews.com/baltimore/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "MD",
+  "metro": "Baltimore",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Pittsburgh",
+  "url": "https://www.cbsnews.com/pittsburgh/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Pittsburgh",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Sacramento",
+  "url": "https://www.cbsnews.com/sacramento/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Sacramento",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "CBS News Atlanta",
+  "url": "https://www.cbsnews.com/atlanta/latest/rss/main",
+  "region": "north_america",
+  "country": "US",
+  "state": "GA",
+  "metro": "Atlanta",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 5 New York",
+  "url": "https://www.fox5ny.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "NY",
+  "metro": "New York",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 11 Los Angeles",
+  "url": "https://www.foxla.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Los Angeles",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 32 Chicago",
+  "url": "https://www.fox32chicago.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "IL",
+  "metro": "Chicago",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 26 Houston",
+  "url": "https://www.fox26houston.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Houston",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 4 Dallas",
+  "url": "https://www.fox4news.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Dallas",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 5 Atlanta",
+  "url": "https://www.fox5atlanta.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "GA",
+  "metro": "Atlanta",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 13 Seattle",
+  "url": "https://www.q13fox.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "WA",
+  "metro": "Seattle",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 29 Philadelphia",
+  "url": "https://www.fox29.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Philadelphia",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 2 Detroit",
+  "url": "https://www.fox2detroit.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "MI",
+  "metro": "Detroit",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 9 Minneapolis",
+  "url": "https://www.fox9.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "MN",
+  "metro": "Minneapolis",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 10 Phoenix",
+  "url": "https://www.fox10phoenix.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "AZ",
+  "metro": "Phoenix",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 35 Orlando",
+  "url": "https://www.fox35orlando.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Orlando",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 13 Tampa",
+  "url": "https://www.fox13news.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Tampa",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 7 Austin",
+  "url": "https://www.fox7austin.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Austin",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Fox 25 Boston",
+  "url": "https://www.boston25news.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "MA",
+  "metro": "Boston",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "FOX 5 DC",
+  "url": "https://www.fox5dc.com/rss/category/news",
+  "region": "north_america",
+  "country": "US",
+  "state": "DC",
+  "metro": "Washington",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Local 10 Miami",
+  "url": "https://www.local10.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Miami",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "WDIV Detroit",
+  "url": "https://www.clickondetroit.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "MI",
+  "metro": "Detroit",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "KPRC Houston",
+  "url": "https://www.click2houston.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Houston",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Politico Playbook",
+  "url": "https://rss.politico.com/playbook.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Hot Air",
+  "url": "https://hotair.com/feed",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Daily Wire",
+  "url": "https://www.dailywire.com/feeds/rss.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Breitbart",
+  "url": "https://feeds.feedburner.com/breitbart",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "The Guardian US",
+  "url": "https://www.theguardian.com/us-news/rss",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Vox",
+  "url": "https://www.vox.com/rss/index.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "The Atlantic",
+  "url": "https://www.theatlantic.com/feed/all/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "National Review",
+  "url": "https://www.nationalreview.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "The Federalist",
+  "url": "https://thefederalist.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Just Security",
+  "url": "https://www.justsecurity.org/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "law"
+  ]
+ },
+ {
+  "name": "Task & Purpose",
+  "url": "https://taskandpurpose.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "DefenseScoop",
+  "url": "https://defensescoop.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Air & Space Forces Magazine",
+  "url": "https://www.airandspaceforces.com/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "USNI News",
+  "url": "https://news.usni.org/feed",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "The Drive",
+  "url": "https://www.thedrive.com/feed",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Defense One",
+  "url": "https://www.defenseone.com/rss/all/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Nextgov",
+  "url": "https://www.nextgov.com/rss/all/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "government"
+  ]
+ },
+ {
+  "name": "GovExec",
+  "url": "https://www.govexec.com/rss/all/",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "government"
+  ]
+ },
+ {
+  "name": "USGS Earthquakes M4.5 week",
+  "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.atom",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "osint",
+  "lang": "en",
+  "topics": [
+   "disaster"
+  ]
+ },
+ {
+  "name": "NWS Alerts",
+  "url": "https://api.weather.gov/alerts/active.atom",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "osint",
+  "lang": "en",
+  "topics": [
+   "weather"
+  ]
+ },
+ {
+  "name": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/feed/",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "osint",
+  "lang": "en",
+  "topics": [
+   "cyber"
+  ]
+ },
+ {
+  "name": "Krebs on Security",
+  "url": "https://krebsonsecurity.com/feed/",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "osint",
+  "lang": "en",
+  "topics": [
+   "cyber"
+  ]
+ },
+ {
+  "name": "Politico Politics News",
+  "url": "https://rss.politico.com/politics-news.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Politico Congress",
+  "url": "https://rss.politico.com/congress.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "politics"
+  ]
+ },
+ {
+  "name": "Politico Defense",
+  "url": "https://rss.politico.com/defense.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "defense"
+  ]
+ },
+ {
+  "name": "Politico Healthcare",
+  "url": "https://rss.politico.com/healthcare.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "health"
+  ]
+ },
+ {
+  "name": "Politico Economy",
+  "url": "https://rss.politico.com/economy.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "WSJ Opinion",
+  "url": "https://feeds.a.dj.com/rss/RSSOpinion.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "opinion"
+  ]
+ },
+ {
+  "name": "WSJ US Business",
+  "url": "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "business"
+  ]
+ },
+ {
+  "name": "WSJ Tech",
+  "url": "https://feeds.a.dj.com/rss/RSSWSJD.xml",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "tech"
+  ]
+ },
+ {
+  "name": "Philadelphia Inquirer",
+  "url": "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Philadelphia",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "KQED News",
+  "url": "https://ww2.kqed.org/news/feed/",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "San Francisco",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Salt Lake Tribune",
+  "url": "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "UT",
+  "metro": "Salt Lake City",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Tampa Bay Times",
+  "url": "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Tampa",
+  "tier": 2,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "NOLA.com Times-Picayune",
+  "url": "https://www.nola.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc",
+  "region": "north_america",
+  "country": "US",
+  "state": "LA",
+  "metro": "New Orleans",
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Daily Beast",
+  "url": "https://www.thedailybeast.com/arc/outboundfeeds/rss/articles",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "outlet",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Bing News Breaking (mkt en-US)",
+  "url": "https://www.bing.com/news/search?q=breaking&format=rss&mkt=en-US",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "breaking"
+  ]
+ },
+ {
+  "name": "Google News: AP via site search",
+  "url": "https://news.google.com/rss/search?q=site:apnews.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "wire"
+  ]
+ },
+ {
+  "name": "Google News: Reuters via site search",
+  "url": "https://news.google.com/rss/search?q=site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "wire"
+  ]
+ },
+ {
+  "name": "Google News Local: New York",
+  "url": "https://news.google.com/rss/headlines/section/geo/New%20York?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "NY",
+  "metro": "New York",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Houston",
+  "url": "https://news.google.com/rss/headlines/section/geo/Houston?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Houston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Chicago",
+  "url": "https://news.google.com/rss/headlines/section/geo/Chicago?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "IL",
+  "metro": "Chicago",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Los Angeles",
+  "url": "https://news.google.com/rss/headlines/section/geo/Los%20Angeles?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "Los Angeles",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Dallas",
+  "url": "https://news.google.com/rss/headlines/section/geo/Dallas?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Dallas",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Atlanta",
+  "url": "https://news.google.com/rss/headlines/section/geo/Atlanta?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "GA",
+  "metro": "Atlanta",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Phoenix",
+  "url": "https://news.google.com/rss/headlines/section/geo/Phoenix?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "AZ",
+  "metro": "Phoenix",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Philadelphia",
+  "url": "https://news.google.com/rss/headlines/section/geo/Philadelphia?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "PA",
+  "metro": "Philadelphia",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Seattle",
+  "url": "https://news.google.com/rss/headlines/section/geo/Seattle?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "WA",
+  "metro": "Seattle",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Miami",
+  "url": "https://news.google.com/rss/headlines/section/geo/Miami?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Miami",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Denver",
+  "url": "https://news.google.com/rss/headlines/section/geo/Denver?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "CO",
+  "metro": "Denver",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Boston",
+  "url": "https://news.google.com/rss/headlines/section/geo/Boston?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "MA",
+  "metro": "Boston",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: San Francisco",
+  "url": "https://news.google.com/rss/headlines/section/geo/San%20Francisco?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "San Francisco",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Detroit",
+  "url": "https://news.google.com/rss/headlines/section/geo/Detroit?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "MI",
+  "metro": "Detroit",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Minneapolis",
+  "url": "https://news.google.com/rss/headlines/section/geo/Minneapolis?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "MN",
+  "metro": "Minneapolis",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: San Diego",
+  "url": "https://news.google.com/rss/headlines/section/geo/San%20Diego?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "CA",
+  "metro": "San Diego",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Tampa",
+  "url": "https://news.google.com/rss/headlines/section/geo/Tampa?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Tampa",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Las Vegas",
+  "url": "https://news.google.com/rss/headlines/section/geo/Las%20Vegas?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "NV",
+  "metro": "Las Vegas",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Portland",
+  "url": "https://news.google.com/rss/headlines/section/geo/Portland?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "OR",
+  "metro": "Portland",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Baltimore",
+  "url": "https://news.google.com/rss/headlines/section/geo/Baltimore?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "MD",
+  "metro": "Baltimore",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Orlando",
+  "url": "https://news.google.com/rss/headlines/section/geo/Orlando?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "FL",
+  "metro": "Orlando",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Austin",
+  "url": "https://news.google.com/rss/headlines/section/geo/Austin?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "TX",
+  "metro": "Austin",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Charlotte",
+  "url": "https://news.google.com/rss/headlines/section/geo/Charlotte?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "NC",
+  "metro": "Charlotte",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Local: Nashville",
+  "url": "https://news.google.com/rss/headlines/section/geo/Nashville?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": "TN",
+  "metro": "Nashville",
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "local"
+  ]
+ },
+ {
+  "name": "Google News Sports",
+  "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en",
+  "region": "north_america",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "sports"
+  ]
+ },
+ {
+  "name": "Google News Search: wildfire/hurricane/tornado",
+  "url": "https://news.google.com/rss/search?q=wildfire+OR+hurricane+OR+tornado+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "search"
+  ]
+ },
+ {
+  "name": "Google News Search: shooting",
+  "url": "https://news.google.com/rss/search?q=mass+shooting+OR+active+shooter+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "search"
+  ]
+ },
+ {
+  "name": "Google News Search: White House/Congress",
+  "url": "https://news.google.com/rss/search?q=white+house+OR+congress+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "search"
+  ]
+ },
+ {
+  "name": "Google News Search: markets",
+  "url": "https://news.google.com/rss/search?q=stock+market+OR+federal+reserve+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "search"
+  ]
+ },
+ {
+  "name": "Google News Search: ukraine",
+  "url": "https://news.google.com/rss/search?q=ukraine+russia+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "search"
+  ]
+ },
+ {
+  "name": "Google News Search: iran israel",
+  "url": "https://news.google.com/rss/search?q=iran+OR+israel+OR+gaza+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "search"
+  ]
+ },
+ {
+  "name": "Google News Search: china taiwan",
+  "url": "https://news.google.com/rss/search?q=china+OR+taiwan+when:1d&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 2,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "search"
+  ]
+ },
+ {
+  "name": "Reddit r/worldnews hot",
+  "url": "https://www.reddit.com/r/worldnews/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Reddit r/anime_titties",
+  "url": "https://www.reddit.com/r/anime_titties/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Reddit r/Military",
+  "url": "https://www.reddit.com/r/Military/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Reddit r/cybersecurity",
+  "url": "https://www.reddit.com/r/cybersecurity/new/.rss",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 3,
+  "state_media": false,
+  "kind": "social",
+  "lang": "en",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "name": "Google News Search: breaking news",
+  "url": "https://news.google.com/rss/search?q=breaking+news&hl=en-US&gl=US&ceid=US:en",
+  "region": "global",
+  "country": "US",
+  "state": null,
+  "metro": null,
+  "tier": 1,
+  "state_media": false,
+  "kind": "aggregator",
+  "lang": "en",
+  "topics": [
+   "breaking"
+  ]
+ }
+]
