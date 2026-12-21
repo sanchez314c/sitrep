@@ -16,3 +16,11 @@ node_modules/
 .venv/
 venv/
 data/sitrep.db
+
+# Local archives, state, and secrets
+.env.local
+.env.*.local
+*.backup.*
+*.db-wal
+*.db-shm
+*.sqlite3-journal
